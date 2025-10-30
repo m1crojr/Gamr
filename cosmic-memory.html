@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cosmic Memory - Halloween Edition</title>
+  <link rel="stylesheet" href="cosmic-styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+  <h1 class="page-title">Spooky Memory</h1>
+
+  <div id="level-selection-overlay" class="overlay-text visible">
+    Choose Your Curse
+    <div class="level-buttons">
+      <button class="level-button" data-level="easy">Easy (6 Pairs)</button>
+      <button class="level-button" data-level="medium">Medium (9 Pairs)</button>
+      <button class="level-button" data-level="hard">Hard (12 Pairs)</button>
+    </div>
+  </div>
+  <div id="game-over-text" class="overlay-text">
+    YOU'VE BEEN CURSED!
+    <span class="overlay-text-small">Click to Retry</span>
+  </div>
+  <div id="victory-text" class="overlay-text">
+    YOU BROKE THE CURSE!
+    <span class="overlay-text-small">Click to Play Again</span>
+  </div>
+
+  <div class="game-container" id="game-container">
+    <div class="game-info-container">
+      <div class="game-info">
+        ⏱ Time: <span id="time-remaining">100</span>
+      </div>
+      <div class="game-info">
+        🧙 Moves: <span id="flips">0</span>
+      </div>
+      <button id="restart-btn" class="game-control-btn">Restart 🔄</button>
+    </div>
+
+    </div>
+
+  <script src="cosmic-game.js"></script>
+</body>
+</html>
